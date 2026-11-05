@@ -30,3 +30,7 @@ runbook-exec run docs/runbooks/failover.md --var HOST=db-02 --transcript ./inc-1
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [runbook-lint](https://github.com/moveeeax/runbook-lint/issues/1).
